@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>OpenContent CrossLogin</name>
-        <version>1.0</version>
+        <version>2.4.2</version>
+        <status>approved</status>
         <copyright>Copyright © 2010 OpenContent</copyright>
         <license>GNU General Public License v2.0</license>
     </metadata>
