@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/occrosslogin-ls",
-    "description": "OpenContent CrossLogin Tools",
+    "name": "se7enxweb/occrosslogin",
+    "description": "Carries a login across separate Exponential siteaccesses.",
     "type": "exponential-extension",
     "authors": [        
         {

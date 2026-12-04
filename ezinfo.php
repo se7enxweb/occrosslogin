@@ -11,7 +11,7 @@ class occrossloginInfo
     public static function info()
     {
         return array( 'Name' => "occrosslogin",
-                      'Version' => "2.4.2",
+                      'Version' => "2.4.3",
                       'Official status' => "Approved",
                       'Copyright' => "Copyright (C) OpencontentCoop; Copyright (C) 2026 7x",
                       'License' => "as stated by the original authors",
